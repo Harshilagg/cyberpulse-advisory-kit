@@ -6422,6 +6422,24 @@
    "priority": "Low",
    "note": "Weekly roundup (mid-Nov topics: Trezor implant, LLMjacking); likely older than 2 days; not read",
    "logged_at": "2026-11-29T13:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-target-law-firms/",
+   "title": "Hackers Target Hundreds of U.S. Law Firms With Credential Attacks and Vulnerability Exploits",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Sector campaign against US law firms (credential attacks + exploits); no CVE or product named in headline; headline only, date not confirmed (found via search, homepages not fetchable)",
+   "logged_at": "2026-11-29T17:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-breach-todoist-cloud-systems/",
+   "title": "Hackers Breach Todoist Cloud Systems, Stealing Password Hashes and Email Addresses of 6% of Users",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Todoist SaaS breach, password hashes and emails of ~6% of users; no CVE; credential-reuse risk; headline only, date not confirmed (found via search)",
+   "logged_at": "2026-11-29T17:00+05:30"
   }
  ],
  "ids": {
