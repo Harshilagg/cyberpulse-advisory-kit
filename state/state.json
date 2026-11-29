@@ -6359,6 +6359,69 @@
    "priority": "High",
    "note": "1Password GitHub account breach (no CVE); covered by TA26112026.02; source-code theft already reported by THN; no new info judged; found via search",
    "logged_at": "2026-11-28T19:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-breach-sap-github-systems/",
+   "title": "Hackers Reportedly Breach SAP GitHub Systems, Stealing Access Tokens and Manipulating Source Code",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "High",
+   "note": "SAP dev infrastructure/GitHub breach (no CVE); covered by TA27112026.05; headline only, no new info judged; found via search (homepages not fetchable)",
+   "logged_at": "2026-11-29T13:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/q-dir-desktopok-updates-weaponized/",
+   "title": "Malicious Q-Dir and DesktopOK Updates Could Give Hackers Remote Control of Windows PCs",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Q-Dir/DesktopOK trojanized installers/updates (no CVE); same incident logged 27 Nov; found via search",
+   "logged_at": "2026-11-29T13:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "College Board data breach after unauthorised password resets (reported 28 Nov); no CVE; found via search",
+   "logged_at": "2026-11-29T13:00+05:30"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach",
+   "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "US Air Force cloud platform reportedly breached; no CVE; details not read; found via search",
+   "logged_at": "2026-11-29T13:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/bitcoin-core-privacy-flaw/",
+   "title": "Bitcoin Core Privacy Flaw Could Let Attackers Trace Crypto Wallet Addresses to Users' IP Addresses",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Bitcoin Core privatebroadcast IP leak (fixed; original disclosure Jun 2026); no CVE noted; consumer/crypto",
+   "logged_at": "2026-11-29T13:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-to-enable-windows-backup-for-organizations-by-default/",
+   "title": "Microsoft to enable Windows settings backup by default for orgs",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Windows settings backup on by default for organisations; product change, not a vulnerability",
+   "logged_at": "2026-11-29T13:00+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/in-other-news-trezor-implant-llmjacking-bills-hit-1m-sap-flaws-weaponized-within-days/",
+   "title": "In Other News: Trezor Implant, LLMJacking Bills Hit $1M, SAP Flaws Weaponized Within Days",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Weekly roundup (mid-Nov topics: Trezor implant, LLMjacking); likely older than 2 days; not read",
+   "logged_at": "2026-11-29T13:00+05:30"
   }
  ],
  "ids": {
