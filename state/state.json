@@ -6440,6 +6440,42 @@
    "priority": "Medium",
    "note": "Todoist SaaS breach, password hashes and emails of ~6% of users; no CVE; credential-reuse risk; headline only, date not confirmed (found via search)",
    "logged_at": "2026-11-29T17:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "New Balance Japan customer data breach, ~3.7M records; no CVE; consumer retail; headline only, date not confirmed (found via search, homepages not fetchable)",
+   "logged_at": "2026-11-30T11:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-11-23h2-reaches-end-of-support-in-30-days/",
+   "title": "Microsoft: Windows 11 23H2 reaches end of support in 30 days",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Windows 11 23H2 end-of-support reminder; lifecycle notice, no CVE",
+   "logged_at": "2026-11-30T11:00+05:30"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution",
+   "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "Cacti 1.2.31 4HTTP2ROOT zero-day (no CVE); covered by TA27112026.02; search shows no CVE, patch or ITW exploitation yet; no new info",
+   "logged_at": "2026-11-30T11:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Q-Dir/DesktopOK trojanized installers (Python RAT, no CVE); same incident logged 27 Nov",
+   "logged_at": "2026-11-30T11:00+05:30"
   }
  ],
  "ids": {
