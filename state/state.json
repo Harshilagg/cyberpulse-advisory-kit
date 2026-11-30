@@ -6476,6 +6476,60 @@
    "priority": "Medium",
    "note": "Q-Dir/DesktopOK trojanized installers (Python RAT, no CVE); same incident logged 27 Nov",
    "logged_at": "2026-11-30T11:00+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+   "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+   "source": "THN",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Weekly roundup; no single incident; NGINX item relates to NGINX2Root CVE-2026-123007 already covered by TA19112026.02; found via search (homepages not fetchable)",
+   "logged_at": "2026-11-30T17:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+   "title": "RuneScape dev discloses breach, warns players to change passwords",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Consumer gaming breach (Jagex), password reset advised; no CVE; headline only, date not confirmed; found via search",
+   "logged_at": "2026-11-30T17:00+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+   "title": "UK's Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "UK government department confirms cyberattack; department, actor and impact not read; no CVE; headline only, date not confirmed; found via search",
+   "logged_at": "2026-11-30T17:00+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+   "title": "Boston Scientific Data Breach Exposes 177,000 People",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same Boston Scientific vishing breach logged 28 Nov; new detail: 177,000 people affected; no CVE",
+   "logged_at": "2026-11-30T17:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-exploit-veeam-agent-flaw/",
+   "title": "Hackers Exploit Veeam Agent Flaw to Gain SYSTEM Privileges on Windows",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Veeam Agent for Windows CVE-2026-32996 LPE exploitation reported Sep 2026 (THN 2026/09); older than 2 days; not triaged",
+   "logged_at": "2026-11-30T17:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/exploit-nginx-rce-vulnerability/",
+   "title": "Hackers Exploit Critical NGINX RCE Vulnerability in the Wild",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "NGINX RCE exploitation story appears to be Aug 2026 (pre-NGINX2Root); older than 2 days; no evidence of CVE-2026-123007 exploitation found; not triaged",
+   "logged_at": "2026-11-30T17:00+05:30"
   }
  ],
  "ids": {
