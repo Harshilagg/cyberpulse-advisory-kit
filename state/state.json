@@ -6970,6 +6970,106 @@
    "priority": "Low",
    "note": "Product announcement",
    "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/microsoft-windows-server-flaw/",
+   "title": "Microsoft Windows Server Flaw Could Let Hackers Bypass LDAP Signing and Take Over Entire Domains",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "CVE-2026-70229 Windows DC LDAP signing bypass via NTLM relay (CVSS 8.1), fixed Oct 2026 CU (KB5126646), public PoCs (SpecterOps Switcheroo, GitHub 25 Nov); no ITW exploitation",
+   "advisory_id": "TA01122026.05",
+   "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "USB2Shell CVE-2026-98232 Linux kernel SCSI/USB flaw, root via malicious USB device; physical access required; found via search",
+   "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/docker-sandboxes-flaw/",
+   "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude and GitHub API Keys",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Docker Sandboxes CVE-2026-103916 sandbox escape lets AI agents read files/API keys outside sandbox; found via search",
+   "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "5,000+ fake game-cheat malware lures on Hugging Face/GitHub; consumer-focused; no CVE",
+   "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Protopterus Windows spyware, narrowly targeted civil-society victims; no CVE",
+   "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "title": "CISA warns of hackers using AI tools to target federal agencies",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "CISA warning on AI-assisted attacks against US federal agencies; headline only; no CVE",
+   "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+   "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Product feature: Entra ID MFA anti-bot checks; no CVE",
+   "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "Rejetto HFS CVE-2026-61500 KEV (due 3 Dec); already covered by TA01122026.03; no new info",
+   "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "High",
+   "note": "React2Keys / CVE-2025-55182; already covered by TA01122026.04; no new info",
+   "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+   "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+   "source": "SecurityWeek",
+   "type": "Vulnerability",
+   "priority": "Critical",
+   "note": "WP Rocket CVE-2026-125812; already covered by TA01122026.01; no new info",
+   "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/turnitin-security-flaws/",
+   "title": "Hackers Exploit Turnitin Security Flaws to Access Student and Educator Account Information",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Turnitin breach (logged 25 Nov/1 Dec); security flaws used to access accounts; no CVE",
+   "logged_at": "2026-12-01T19:02+05:30"
   }
  ],
  "ids": {
@@ -6987,6 +7087,6 @@
   "26112026": 3,
   "27112026": 5,
   "28112026": 2,
-  "01122026": 4
+  "01122026": 5
  }
 }
