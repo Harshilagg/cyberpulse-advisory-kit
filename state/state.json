@@ -6530,6 +6530,446 @@
    "priority": "Low",
    "note": "NGINX RCE exploitation story appears to be Aug 2026 (pre-NGINX2Root); older than 2 days; no evidence of CVE-2026-123007 exploitation found; not triaged",
    "logged_at": "2026-11-30T17:00+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "Critical",
+   "note": "WP Rocket CVE-2026-125812 (CVSS 9.8) unauth RCE via rocket_beacon, exploited since 25 Nov (Patchstack), fixed 3.24.2",
+   "advisory_id": "TA01122026.01",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Critical",
+   "note": "WP Rocket CVE-2026-125812 exploited; 5.6M sites; fixed 3.24.2",
+   "advisory_id": "TA01122026.01",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+   "title": "'4HTTP2SHELL' Cacti Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "type": "Vulnerability",
+   "priority": "Critical",
+   "note": "Cacti 4HTTP2ROOT/4HTTP2SHELL (GHSA-5x85-g4vc-gq53, no CVE) now exploited ITW since 27 Nov (~1,800 attempts, Previdian); branch fixes, 1.2.32 pending; follow-up to TA27112026.02",
+   "advisory_id": "TA01122026.02",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "kev:CVE-2026-61500",
+   "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "source": "CISA KEV",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "CVE-2026-61500 Rejetto HFS weak PRNG -> admin session forgery/RCE (CVSS 9.3), KEV 30 Nov (due 3 Dec); GT13 relay for Check Point attacks (TA25112026.01); fixed 3.2.1",
+   "advisory_id": "TA01122026.03",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "kev:CVE-2026-125160",
+   "title": "TYPO3 CMS Information Disclosure Vulnerability",
+   "source": "CISA KEV",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "CVE-2026-125160 TYPO3 Form Framework info disclosure (CVSS 6.3), exploited, KEV 30 Nov (due 14 Dec)",
+   "advisory_id": "TA01122026.03",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "KEV 30 Nov: Rejetto HFS CVE-2026-61500 (GT13/Check Point link) and TYPO3 CVE-2026-125160",
+   "advisory_id": "TA01122026.03",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "High",
+   "note": "React2Keys (CloudSEK 30 Nov): CVE-2025-55182 React2Shell mass exploitation 9-19 Nov, 50k+ secrets, 19k hosts, 400+ orgs",
+   "advisory_id": "TA01122026.04",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/50000-stolen-keys-fuel-cyberattacks/",
+   "title": "Hackers Steal 50,000 AI and Cloud Keys, Then Use Victims' Accounts to Fund More Cyberattacks",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "High",
+   "note": "Likely same React2Keys campaign (50,000 keys, victims fund attacks); headline only",
+   "advisory_id": "TA01122026.04",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Canada military export permit system breach, suspected AI-assisted; no CVE; headline only",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "easyDNS breach: customer AWS keys and mail password hashes, key misuse reported; no CVE",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same easyDNS breach; no CVE",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "RubyGems registry flaw let gem publishers run code on registry; fixed server-side; CVE not checked",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/rubygems-code-execution-flaw/",
+   "title": "Critical Flaw in RubyGems Could Allow Hackers to Run Arbitrary Code on Package Registry Servers",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Same RubyGems registry flaw",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/fb-ai-software-updates-breach-networks/",
+   "title": "FBI Warns Hackers Are Using AI, Stolen Credentials, and Malicious Software Updates to Breach Networks",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "FBI warning: AI, stolen credentials, malicious updates; headline only",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/exploit-claims-defender-update-blocking/",
+   "title": "Hackers Advertise Windows Exploit That Claims to Silently Stop Microsoft Defender Updates",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Exploit advertised claiming to block Defender updates; unverified; no CVE",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/digit-platform-sql-injection/",
+   "title": "CERT-In Flags Critical SQL Injection Vulnerability in DIGIT Government Platform, Putting Sensitive Data at Risk",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "CERT-In: critical SQLi in DIGIT government platform (India); headline only, date not confirmed",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/rhysida-uses-ai-assistant",
+   "title": "Rhysida Ransomware Hackers Use AI Assistant to Steal Data and Encrypt Company Servers",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Rhysida ransomware using AI assistant; headline only, date not confirmed",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach",
+   "title": "Turnitin confirms student data exposed in education platform breach",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Turnitin breach update: student data exposed (incident logged 25 Nov)",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack",
+   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Pacific Blue Cross cyberattack under investigation; no CVE",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "dm customer data breach via Bazaarvoice (third party); no CVE",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/cyberav3ngers-tamper-with-safeguards/",
+   "title": "CyberAv3ngers Hackers Move Beyond Website Defacement to Manipulate Industrial Safety Systems",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "CyberAv3ngers manipulating industrial safety systems; headline only, date not confirmed",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-hijack-coding-agents/",
+   "title": "Hackers Turn AI Coding Agents Against Their Owners to Steal Credentials and Control Systems",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "AI coding agents abused to steal credentials; headline only",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "GreedyRat botnet on Android TV boxes (bandwidth-sharing monetisation)",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "CyberStrikeAI open-source pulled after abuse by attackers",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-steal-prompts-keys/",
+   "title": "Hackers Steal AI Prompts and Cloud Access Keys From 3 Providers Despite Privacy Protections",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "AI prompts and cloud keys stolen from 3 providers; headline only",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-breach-cia-and-us-intelligence-networks/",
+   "title": "Hackers Reportedly Breach CIA and US Intelligence Networks, Exposing Sensitive Unclassified Information",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Reported breach of CIA/US intelligence unclassified networks; headline only",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/fake-military-documents-hide-spyware/",
+   "title": "Hackers Hide Spy Malware in Fake Military Documents Sent to Ukrainian Government Officials",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Spyware in fake military documents targeting Ukrainian officials",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/remus-stealer-intercepts-gmail/",
+   "title": "Malicious Chrome Extension Lets Remus Stealer Intercept Gmail Messages Without Login Prompts",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Remus stealer via malicious Chrome extension intercepts Gmail",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/remus-resumes-gmail-theft/",
+   "title": "Remus Malware Can Resume Stealing Gmail Messages After Users Change Passwords and Sign Back In",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same Remus stealer",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/ultramob-spyware-android-and-iphones/",
+   "title": "UltraMob Spyware Infects Android and iPhones to Steal Photos, Contacts and Location Data",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "UltraMob mobile spyware; headline only",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/fake-authenticators-infect-220/",
+   "title": "220 Victims Found in Malware Campaign Using Fake Microsoft Store Authenticator Apps",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Fake Microsoft Store authenticator apps, 220 victims",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/critical-netscaler-vulnerability-exploited-in-attacks/",
+   "title": "Critical NetScaler Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "NetScaler CVE-2026-19490 exploitation story from Sep 2026; older than 2 days",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Theoretical ML-KEM/ML-DSA research result; not practical",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/claude-ai-nists-quantum-safe-standards/",
+   "title": "Claude AI Finds Theoretical Weakness in Cryptography Used by NIST’s Quantum-Safe Standards",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Same ML-KEM/ML-DSA research",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Privacy/product news; not a security incident",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
+   "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Phishing kit overview/feature article",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Weight2Shell AI model backdoor research",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Weekly recap; no single incident",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes",
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Google Authenticator iOS crash; operational bug",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/google-authenticator-ios-update-crashes/",
+   "title": "Google Authenticator iOS Update Crashes on Launch, Locking iPhone Users Out of 2FA Accounts",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Same Google Authenticator crash",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/gta-vi-scam-steals-passwords/",
+   "title": "Hackers Lure GTA VI Fans With Fake PC Streaming App, Then Install Password-Stealing Malware",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Consumer lure: fake GTA VI app with stealer",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/openai-agents-bypass-sandbox/",
+   "title": "Cisco Talos Reveals How OpenAI AI Agents Bypassed Sandbox Restrictions to Access Government Websites",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Talos research on AI agents bypassing sandbox",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/fake-downloads-spread-spyware/",
+   "title": "Hackers Hide Spyware in Fake Software Downloads to Secretly Monitor and Control Windows PCs",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Fake software downloads with spyware; generic",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/telegram-espionage-recruitment-exposed/",
+   "title": "Researchers Uncover 3,089 Telegram Recruitment Posts Linked to Espionage and Criminal Activities",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Telegram recruitment posts research",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Xerox QR labels expired domain; not an attack on customers",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+   "title": "AI agents can cut security corners—and you wouldn’t even notice",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Opinion/sponsored-style article",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+   "title": "Com group leader gets 14.5 years for blackmailing young girls",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Law enforcement sentencing",
+   "logged_at": "2026-12-01T13:07+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Product announcement",
+   "logged_at": "2026-12-01T13:07+05:30"
   }
  ],
  "ids": {
@@ -6546,6 +6986,7 @@
   "25112026": 7,
   "26112026": 3,
   "27112026": 5,
-  "28112026": 2
+  "28112026": 2,
+  "01122026": 4
  }
 }
