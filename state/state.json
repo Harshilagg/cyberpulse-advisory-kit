@@ -7215,6 +7215,79 @@
    "priority": "Low",
    "note": "Same Protopterus spyware already logged; narrow targeting",
    "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Microsoft AI-assisted intrusion on ISP Linux/PHP app; same incident as CyberPress AI-assisted Linux breach already logged; no CVE",
+   "logged_at": "2026-12-02T13:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/whatsapp-warns-iphone-malware-attacks/",
+   "title": "WhatsApp Warns iPhone Users of Malware Attacks That Can Hijack Accounts by Visiting Websites",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "High",
+   "note": "Same WhatsApp iOS Coruna/DarkSword web-delivered exploit kit campaign covered in TA02122026.01; no new info; no CVE",
+   "advisory_id": "TA02122026.01",
+   "logged_at": "2026-12-02T13:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/microsoft-windows-update-ntlm-authentication/",
+   "title": "Microsoft Windows Update Causes NTLM Authentication Failures in Enterprise Apps and SSO",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Windows update causing NTLM authentication failures in enterprise apps/SSO; operational issue, not a vulnerability; no CVE",
+   "logged_at": "2026-12-02T13:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-breach-easydns-cloud-systems/",
+   "title": "Hackers Breach easyDNS Cloud Systems, Stealing Customer Data and Email Password Hashes",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same easyDNS breach already logged; no CVE",
+   "logged_at": "2026-12-02T13:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/canada-websites-ai-linked-network-intrusions/",
+   "title": "Canada Warns Government Websites May Go Offline Following AI-Linked Network Intrusions",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same Canadian govt suspected AI-assisted intrusion already logged; no CVE",
+   "logged_at": "2026-12-02T13:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/cisa-ai-agents-cyberattacks/",
+   "title": "CISA Warns Hackers Are Using AI Agents to Launch Faster Cyberattacks on US Government Networks",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same CISA warning on AI-assisted attacks against US federal agencies already logged; no CVE",
+   "logged_at": "2026-12-02T13:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Commentary on Anthropic ML-KEM/ML-DSA research disclosure; same theoretical research already logged",
+   "logged_at": "2026-12-02T13:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same Canada export permit system breach already logged; no CVE",
+   "logged_at": "2026-12-02T13:00+05:30"
   }
  ],
  "ids": {
