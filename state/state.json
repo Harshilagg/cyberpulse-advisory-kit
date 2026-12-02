@@ -7288,6 +7288,51 @@
    "priority": "Medium",
    "note": "Same Canada export permit system breach already logged; no CVE",
    "logged_at": "2026-12-02T13:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-weaponize-linux-iot/",
+   "title": "Hackers Turn Linux Servers and Smart Devices Into Weapons for Cyberattacks",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "FlyLegit DDoS botnet on Linux/IoT via weak Telnet creds and old CVE-2018-10561 (GPON); CNCERT/NSFOCUS; mostly China-focused",
+   "logged_at": "2026-12-02T15:05+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/pavokwiloader-hijacks-browsers/",
+   "title": "Researchers Warn PavokwiLoader Malware Can Secretly Hijack Browsers and Steal Passwords",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "PavokwiLoader Windows loader/RAT adds credential theft (Chrome ABE, Firefox, Telegram); spread via cracked software and Vidar; OALABS; no CVE",
+   "logged_at": "2026-12-02T15:05+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+   "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Osaic Wealth (US broker-dealer) breach 1-9 Nov 2026, 3.3M people, SSNs/account numbers; no group claimed; no CVE",
+   "logged_at": "2026-12-02T15:05+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "title": "Google upgrades Android security and scam protection features",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Android 17 Advanced Protection/scam-protection features; product news; no CVE",
+   "logged_at": "2026-12-02T15:05+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ai-coding-agents-hijacked-using-agentsmd-file-in-downloads-folder/",
+   "title": "AI coding agents hijacked using AGENTS.md file in Downloads folder",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Old article (25 Oct 2026) surfaced via search; malicious AGENTS.md hijacks Codex/Claude Code; no CVE",
+   "logged_at": "2026-12-02T15:05+05:30"
   }
  ],
  "ids": {
