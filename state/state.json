@@ -7070,6 +7070,151 @@
    "priority": "Medium",
    "note": "Turnitin breach (logged 25 Nov/1 Dec); security flaws used to access accounts; no CVE",
    "logged_at": "2026-12-01T19:02+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "source": "THN",
+   "type": "Threat",
+   "priority": "High",
+   "note": "WhatsApp/Telegram force iOS updates: Coruna (iOS 13-17.2.1)/DarkSword (18.4-18.7) kits delivered via websites/ads, active mass exploitation; no CVE for iOS flaws (Optimizely CVE-2026-132224 related)",
+   "advisory_id": "TA02122026.01",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "source": "THN",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "CVE-2026-97631 EDK II PXE IPv6 overflow (CVSS 9.5) Secure Boot bypass; first disclosed Oct 2026; no ITW exploitation, Google lab PoC not public; vendor BIOS updates rolling out",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "source": "THN",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Docker Sandboxes CVE-2026-103916; same as CyberPress item logged earlier",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "source": "THN",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "ARTEX AI framework itself hackable by targets; research; ARTEX already logged; no CVE",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+   "title": "easyDNS Data Breach Impacts Customer Information",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same easyDNS breach already logged; no CVE",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "CVE-2026-125160 TYPO3 exploited/KEV 30 Nov; covered by TA01122026.03; no new info",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Same ML-KEM/ML-DSA theoretical research already logged",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Canadian govt suspected AI-assisted attack (same as military export permit breach logged 1 Dec); no CVE",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "JERA (Japanese power company) data exfiltration; no CVE; not read",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+   "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Industry/AI news; not a threat",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "pCloud Pass breach update: encrypted vault data accessed; already logged; no CVE",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+   "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same College Board breach already logged; no CVE",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same US Air Force Cloud One breach already logged; no CVE",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/ai-assisted-linux-breach-exposes-data/",
+   "title": "AI-Assisted Hackers Access Customer Data Within Minutes of Breaking Into Linux Servers",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Microsoft: AI-assisted intrusion via custom PHP app on Linux, CyberStrikeAI-linked infra; no CVE/actor",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-hijack-android-streamers/",
+   "title": "Hackers Hijack Android TV Boxes to Secretly Sell Owners' Internet Access",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same GreedyRat Android TV box botnet already logged",
+   "logged_at": "2026-12-02T11:13+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/citizen-lab-exposes-protopterus/",
+   "title": "Citizen Lab Uncovers Protopterus Windows Spyware That Steals Files and Records Audio",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Same Protopterus spyware already logged; narrow targeting",
+   "logged_at": "2026-12-02T11:13+05:30"
   }
  ],
  "ids": {
@@ -7087,6 +7232,7 @@
   "26112026": 3,
   "27112026": 5,
   "28112026": 2,
-  "01122026": 5
+  "01122026": 5,
+  "02122026": 1
  }
 }
