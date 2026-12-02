@@ -7414,6 +7414,108 @@
    "priority": "Medium",
    "note": "Same incident as earlier JERA data exfiltration entry; operations unaffected; no CVE",
    "logged_at": "2026-12-02T16:56+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "title": "HPE warns of hardcoded credentials in Networking COP platform",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "HPE Networking Central On-Premises CVE-2026-137285/137286 (CVSS 10.0 hard-coded creds, pre-auth) + 19 more; fixed 2.5.8.13; not exploited; found via search (BC homepage failed)",
+   "advisory_id": "TA02122026.02",
+   "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/openssl-4-1-1-released-security-updates/",
+   "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "OpenSSL 4.1.1 fixes 16 CVEs (e.g. CVE-2026-120665 ECH impersonation, CVE-2026-95691 QUIC UAF); no exploitation/PoC reported",
+   "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+   "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "High",
+   "note": "Same WhatsApp/Telegram iOS Coruna/DarkSword web exploit kit story covered by TA02122026.01; no new info",
+   "advisory_id": "TA02122026.01",
+   "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+   "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "High",
+   "note": "Same WhatsApp iOS exploit kit story covered by TA02122026.01; no new info",
+   "advisory_id": "TA02122026.01",
+   "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+   "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Update on Canadian govt export permit system AI-assisted breach (data stolen confirmed); already logged; no CVE",
+   "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+   "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same CISA/FBI AI-assisted attack guidance already logged; no CVE",
+   "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Healthcare/insurance data breach disclosures; no CVE",
+   "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+   "title": "UK's Hardest AI Hacking Test Doesn't Survive Its First Round",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "AI capability evaluation news; not an incident",
+   "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/fake-vcs-hijack-wallets/",
+   "title": "Fake Venture Capitalists Trick Tech Startups Into Giving Up Crypto Wallet Access",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Same FBI VC impersonation warning already logged; no CVE",
+   "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/ai-account-hijacks-outlast-resets/",
+   "title": "Hackers Can Hijack AI Accounts Even After Password Resets and Run Up Charges",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "AI account session hijack persisting after password reset; headline only; no CVE",
+   "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-hack-breachforums/",
+   "title": "Hackers Hack BreachForums, Leaking 711,000 Email Addresses and Password Hashes",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "BreachForums user DB leak; no CVE",
+   "logged_at": "2026-12-02T19:13+05:30"
   }
  ],
  "ids": {
@@ -7432,6 +7534,6 @@
   "27112026": 5,
   "28112026": 2,
   "01122026": 5,
-  "02122026": 1
+  "02122026": 2
  }
 }
