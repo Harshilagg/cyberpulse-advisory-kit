@@ -7333,6 +7333,87 @@
    "priority": "Low",
    "note": "Old article (25 Oct 2026) surfaced via search; malicious AGENTS.md hijacks Codex/Claude Code; no CVE",
    "logged_at": "2026-12-02T15:05+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/rust-implant-evades-defender/",
+   "title": "LostTrust-Linked Malware Evades Microsoft Defender Alerts Using Stealthy Rust Implant",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Old article (27 Nov 2026); SOCRadar: LostTrust/MetaEncryptor Rust implant 'Streamer'; no CVE",
+   "logged_at": "2026-12-02T16:56+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/fifa-confirms-data-breach/",
+   "title": "FIFA Confirms Data Breach After Hackers Steal Internal Documents and Business Information",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Old article (26 Nov 2026); FIFA breach claimed by Handsome Boy Hacking Club; no CVE",
+   "logged_at": "2026-12-02T16:56+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/818-fake-banks-phish/",
+   "title": "Hackers Create 818 Fake Bank Websites, Then Use Fraud Alerts to Steal Customer Passwords",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Phishing campaign: 818 fake sites imitating 170+ US banks/credit unions; no CVE",
+   "logged_at": "2026-12-02T16:56+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "title": "FBI warns of scammers impersonating European venture capitalists",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "FBI warning on VC impersonation fraud targeting US startups; no CVE",
+   "logged_at": "2026-12-02T16:56+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Same incident as earlier Docker Sandboxes API-key leak entries (Medium); no new info",
+   "logged_at": "2026-12-02T16:56+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same campaign as earlier fake Microsoft Store authenticator apps entry (220 victims); no CVE",
+   "logged_at": "2026-12-02T16:56+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same incident as earlier UK government department (DWP) cyberattack entry; no CVE",
+   "logged_at": "2026-12-02T16:56+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Privacy setting change; not a security incident",
+   "logged_at": "2026-12-02T16:56+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+   "title": "Japan's largest power company JERA hacked, operations unaffected",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Same incident as earlier JERA data exfiltration entry; operations unaffected; no CVE",
+   "logged_at": "2026-12-02T16:56+05:30"
   }
  ],
  "ids": {
