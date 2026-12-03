@@ -7724,6 +7724,24 @@
    "priority": "Low",
    "note": "Old article (10 Jun 2026) surfaced via search; not triaged",
    "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Port of Rotterdam Authority breach; employee contact data exposed, operations unaffected, no group claimed; no CVE",
+   "logged_at": "2026-12-03T15:05+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/ai-telegram-malware-strikes/",
+   "title": "Hackers Use AI-Powered Telegram Malware to Encrypt Files and Hijack Windows PCs",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Unit 42: Neural Override Python RAT with Telegram C2 and optional AI mode; no campaign scale or victims disclosed; no CVE",
+   "logged_at": "2026-12-03T15:05+05:30"
   }
  ],
  "ids": {
