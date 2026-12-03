@@ -7615,6 +7615,115 @@
    "priority": "Medium",
    "note": "Trojanised SoftwareOK (Q-Dir/DesktopOK) updates deliver RAT; same campaign logged 27 Nov; no CVE",
    "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "TeamCity On-Prem CVE-2026-136858 (CVSS 9.1) pre-auth build agent impersonation; fixed 2026.1.7/2026.2.3/2026.3 + patch plugin; not exploited, no public PoC",
+   "advisory_id": "TA03122026.01",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "CyberAv3ngers/TGR-STA-1128 (IRGC-linked) PLC/HMI tampering on exposed ICS in US/UK water and energy; Unit 42/DTI/Recorded Future research; AI-assisted ops; no CVE",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Android 17 QPR2 Dec bulletin: CVE-2026-59024 MPEG-2 RCE, CVE-2026-59039 IMS RCE, CVE-2026-58897; patch level 2026-12-01; not exploited",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/node-js-22-x-24-x-and-26-x-versions/",
+   "title": "Node.js Warns of High-Severity Security Vulnerabilities Across 22.x, 24.x and 26.x Versions",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Node.js advance notice: High-severity fixes for 22.x/24.x/26.x due ~9 Dec 2026; no CVEs or details yet",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "NSA/CISA/ONCD PQC migration guidance after AI crypto research; no immediate threat; no CVE",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/openssh-quantum-decryption-ssh-traffic/",
+   "title": "OpenSSH Warns of Quantum Decryption Risks as Attackers Could Harvest Encrypted SSH Traffic for Future Attacks",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "OpenSSH harvest-now-decrypt-later warning; recommends hybrid PQ key exchange; no CVE",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Same TZRat Android RAT already logged 3 Dec (BleepingComputer); no CVE",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/django4shell-flaw-geodjango/",
+   "title": "Django4Shell Flaw Could Let Hackers Execute Malicious Code on Django Servers Through GeoDjango",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Same Django4Shell CVE-2026-124827 already logged 3 Dec; needs staff auth; not exploited",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-claim-resecurity-hack-firm-says-it-was-a-honeypot/",
+   "title": "Hackers claim to hack Resecurity, firm says it was a honeypot",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Old article (3 Jan 2026) surfaced via search; not triaged",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/open-vsx-publisher-account-hijacked-in-fresh-glassworm-attack/",
+   "title": "Open VSX Publisher Account Hijacked in Fresh GlassWorm Attack",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Old article (2 Feb 2026) surfaced via search; not triaged",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/cisco-patches-zero-day-flaw-affecting-routers-and-switches/",
+   "title": "Cisco Patches Zero-Day Flaw Affecting Routers and Switches",
+   "source": "SecurityWeek",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Old article (25 Sep 2025, CVE-2025-20352) surfaced via search; not triaged",
+   "logged_at": "2026-12-03T13:06+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/servicenow-patches-vulnerability-exploited-against-some-customers/",
+   "title": "ServiceNow Patches Vulnerability Exploited Against Some Customers",
+   "source": "SecurityWeek",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Old article (10 Jun 2026) surfaced via search; not triaged",
+   "logged_at": "2026-12-03T13:06+05:30"
   }
  ],
  "ids": {
@@ -7633,6 +7742,7 @@
   "27112026": 5,
   "28112026": 2,
   "01122026": 5,
-  "02122026": 2
+  "02122026": 2,
+  "03122026": 1
  }
 }
