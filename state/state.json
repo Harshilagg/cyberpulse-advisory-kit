@@ -7742,6 +7742,52 @@
    "priority": "Medium",
    "note": "Unit 42: Neural Override Python RAT with Telegram C2 and optional AI mode; no campaign scale or victims disclosed; no CVE",
    "logged_at": "2026-12-03T15:05+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/critical-watchguard-flaws/",
+   "title": "Critical WatchGuard Flaws Could Let Hackers Execute Malicious Code on Windows Systems",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "High",
+   "advisory_id": "TA03122026.02",
+   "note": "WatchGuard Endpoint Security (Windows) 29 CVEs incl. CVE-2026-138715/138716 unauth POP3 RCE (CVSS 9.5/9.0), CVE-2026-138697 ELAM termination; fixed 8.00.26.00013; not exploited",
+   "logged_at": "2026-12-03T17:01+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+   "title": "Android's December 2026 Updates Patch Vulnerabilities, Improve Protections",
+   "source": "SecurityWeek",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Same Android Dec 2026 bulletin already logged (CVE-2026-59024, CVE-2026-59039); 85 flaws, none exploited",
+   "logged_at": "2026-12-03T17:01+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/exploit-mcp-server-vulnerabilities/",
+   "title": "Hackers Could Exploit MCP Server Vulnerabilities to Execute Commands on Developers' Machines",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "mcp-server-git (fixed 2026.11.18), AWS API MCP Server CVE-2026-115413 (fixed 1.6.0), Ruflo SSRF; research, not exploited",
+   "logged_at": "2026-12-03T17:01+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/microsoft-warns-windows-11-update/",
+   "title": "Microsoft Warns Windows 11 Update Could Leave PCs Stuck in Boot Loops or Recovery Mode",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "KB5127936 boot failures with legacy PxHlpa64.sys under VBS; operational, no CVE",
+   "logged_at": "2026-12-03T17:01+05:30"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync",
+   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "KB5132061/KB5132043 break Autodesk Desktop Connector sync; operational, no CVE",
+   "logged_at": "2026-12-03T17:01+05:30"
   }
  ],
  "ids": {
@@ -7761,6 +7807,6 @@
   "28112026": 2,
   "01122026": 5,
   "02122026": 2,
-  "03122026": 1
+  "03122026": 2
  }
 }
