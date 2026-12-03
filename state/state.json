@@ -7516,6 +7516,105 @@
    "priority": "Low",
    "note": "BreachForums user DB leak; no CVE",
    "logged_at": "2026-12-02T19:13+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Django4Shell CVE-2026-124827 (CVSS 9.0) GeoDjango RasterField RCE; needs staff auth + GDAL EHdr; fixed 6.1.4/6.0.11/5.2.20; not exploited; also CVE-2026-132092/115868/125673",
+   "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "HPE Networking Central On-Prem CVE-2026-137285/137286 (CVSS 10.0) etc; already covered by TA02122026.02, no new info; not exploited",
+   "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+   "title": "New TZRat Android malware silently livestreams victims' screens",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "TZRat Android RAT livestreams screens; headline only; no CVE",
+   "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "title": "Foxconn confirms security breach after hackers demand $15 million",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Foxconn confirms breach with $15M extortion demand; article fetch failed; no CVE/vector disclosed",
+   "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Autonomous AI-driven attack on Perplexity to steal cloud creds; article fetch failed; no CVE",
+   "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "title": "pCloud confirms hackers accessed encrypted password vaults",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "pCloud Pass encrypted vaults accessed; same incident already logged 28 Nov/2 Dec; no CVE",
+   "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Vendor funding news",
+   "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+   "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "CISO salary report; not an incident",
+   "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+   "source": "SecurityWeek",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Chrome 158.0.8127.107/.108 fixes 229 flaws (21 critical); none exploited per Google",
+   "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/critical-linux-telnetd-flaw/",
+   "title": "Critical Linux Telnetd Flaw Could Let Hackers Gain Root Access Without Authentication",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "NetKit telnetd (Debian/Gentoo 0.17-42 and earlier) CVE-2026-141380 CVSS 9.8 pre-auth root via env injection; no fix yet; no PoC or exploitation reported; watch for PoC",
+   "logged_at": "2026-12-03T11:05+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hijacked-softwareok-updates-backdoor-windows/",
+   "title": "Hackers Use Compromised SoftwareOK Updates to Secretly Control Windows PCs",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Trojanised SoftwareOK (Q-Dir/DesktopOK) updates deliver RAT; same campaign logged 27 Nov; no CVE",
+   "logged_at": "2026-12-03T11:05+05:30"
   }
  ],
  "ids": {
