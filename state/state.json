@@ -7900,6 +7900,81 @@
    "priority": "Low",
    "note": "Old article (4 Nov 2026) surfaced via search; not triaged",
    "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "High",
+   "advisory_id": "TA04122026.03",
+   "note": "Acronis Backup cPanel/WHM + Plesk CVE-2026-87887 (CVSS 7.5, unauth info disclosure) exploited in limited targeted attacks; KEV 3 Dec; 1.9.4 no fix yet; found via search (homepages blocked)",
+   "logged_at": "2026-12-04T13:06+05:30"
+  },
+  {
+   "url": "kev:CVE-2026-87887",
+   "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "source": "CISA KEV",
+   "type": "Vulnerability",
+   "priority": "High",
+   "advisory_id": "TA04122026.03",
+   "note": "KEV added 3 Dec 2026, due 17 Dec; ransomware Unknown; CVE-2026-87887",
+   "logged_at": "2026-12-04T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "High",
+   "advisory_id": "TA04122026.04",
+   "note": "CODESYS Control CVE-2026-127148 (CVSS 9.8) pre-auth RCE on PLCs (PLC2SHELL) + 8 more CVEs; fixed 3.5.22.50, 4.24.0.0 due Dec; not exploited, no public PoC",
+   "logged_at": "2026-12-04T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "vBulletin2Shell CVE-2026-137330; covered by TA04122026.01; public PoC already noted, no new info",
+   "logged_at": "2026-12-04T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/critical-linux-kernel-flaw/",
+   "title": "Critical Linux Kernel Flaw Lets Hackers Bypass Firewall Rules and Access Restricted Services",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "Linux IPv6 conntrack CVE-2026-139281; covered by TA04122026.02; no new info seen",
+   "logged_at": "2026-12-04T13:06+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Huntress: device-code phishing Nov 2026, 468 rogue device registrations in 305 orgs via ROADtools, PRT persistence (device names MH-<16 hex>, build 10.0.19041.928); no CVE",
+   "logged_at": "2026-12-04T13:06+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-releases-second-emergency-patch-for-exploited-flaws/",
+   "title": "PaperCut releases second emergency patch for exploited flaws",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Old article (28 Aug 2026, CVE-2026-81578/82078) surfaced via search; not triaged",
+   "logged_at": "2026-12-04T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/nsa-cisa-faster-encryption-upgrades/",
+   "title": "NSA, CISA and Tech Giants Urge Faster Encryption Upgrades as Advanced AI Exposes Cryptographic Weaknesses",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "PQC migration guidance; same story logged 3 Dec; no CVE",
+   "logged_at": "2026-12-04T13:06+05:30"
   }
  ],
  "ids": {
@@ -7920,6 +7995,6 @@
   "01122026": 5,
   "02122026": 2,
   "03122026": 2,
-  "04122026": 2
+  "04122026": 4
  }
 }
