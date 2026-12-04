@@ -7788,6 +7788,118 @@
    "priority": "Low",
    "note": "KB5132061/KB5132043 break Autodesk Desktop Connector sync; operational, no CVE",
    "logged_at": "2026-12-03T17:01+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "High",
+   "advisory_id": "TA04122026.01",
+   "note": "vBulletin2Shell CVE-2026-137330 (CVSS 9.3/9.8) unauth PHP deserialisation RCE; public PoC (Duarte Santos); fixed 6.2.2/6.2.3/6.2.4 PL1 19 Nov; not exploited yet; also CVE-2026-137328/137329",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/exploit-critical-vbulletin2shell-flaw/",
+   "title": "Hackers Could Exploit Critical vBulletin2Shell Flaw to Take Over Forum Servers Without Login",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "High",
+   "advisory_id": "TA04122026.01",
+   "note": "Same vBulletin2Shell CVE-2026-137330; covered by TA04122026.01",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "High",
+   "advisory_id": "TA04122026.02",
+   "note": "Linux netfilter IPv6 conntrack CVE-2026-139281 (CVSS 9.1) remote firewall bypass via crafted IPv6 fragments; RHEL 8 RHSA-2026:107608; Debian/Ubuntu pending; no exploitation/PoC",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "High",
+   "advisory_id": "TA04122026.02",
+   "note": "Same CVE-2026-139281; covered by TA04122026.02 (article fetch failed)",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "DoorDash breach via AI-automated exploitation of an undisclosed vuln (22 Oct-25 Nov); contact data exposed; no CVE",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Apiiro MIOU campaign: ~36 GitHub repos with fake Lighter/Aster MCP servers drop Beretta stealer + clipboard hijacker on Windows; no CVE",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Island DevGating: 8 malicious PyPI packages (mailreader, confext, webreader, pafer, resion, pafex, colook, basic-crypt), .pth persistence, npoint.io in-memory payload; no CVE",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/blockchain-captchas-steal-passwords/",
+   "title": "Hackers Use Blockchain-Powered Fake CAPTCHAs to Steal Windows and Mac Passwords",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Point Wild: ClickFix fake CAPTCHA with smart-contract-hosted commands; RtkAudioService Windows stealer + macOS backdoor; no CVE",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/fake-game-installer-spies/",
+   "title": "Fake Game Installer Could Let Hackers Steal Your Passwords and Spy Through Your Webcam",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "G DATA: fake UnoPlay installers deliver IRAHook Java RAT; consumer-focused; no CVE",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+   "title": "Django Patches 'Django4Shell' Flaw Leading to RCE",
+   "source": "SecurityWeek",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Same Django4Shell CVE-2026-124827 already logged 3 Dec; no new info",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/react2shell-flaw-exploited-to-breach-30-orgs-77k-ip-addresses-vulnerable/",
+   "title": "React2Shell flaw exploited to breach 30 orgs, 77k IP addresses vulnerable",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Old article (6 Dec 2025, CVE-2025-55182) surfaced via search; not triaged",
+   "logged_at": "2026-12-04T11:06+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/",
+   "title": "mSecure password manager hack prompts password reset warnings",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Old article (4 Nov 2026) surfaced via search; not triaged",
+   "logged_at": "2026-12-04T11:06+05:30"
   }
  ],
  "ids": {
@@ -7807,6 +7919,7 @@
   "28112026": 2,
   "01122026": 5,
   "02122026": 2,
-  "03122026": 2
+  "03122026": 2,
+  "04122026": 2
  }
 }
