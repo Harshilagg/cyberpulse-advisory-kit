@@ -7145,6 +7145,79 @@
    "priority": "Low",
    "note": "January 2026 Patch Tuesday (CVE-2026-20805), published 13 Jan 2026, older than 2 days; not triaged",
    "logged_at": "2026-12-04T17:12+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "OpenEMR 8 flaws exploited (VulnCheck honeypots, 1,053 attacks 9-27 Nov): CVE-2026-124469, -124450, -124490, -124446, -24849, -126443, -32238, -124488; fixed 8.5.0; not in CISA KEV",
+   "advisory_id": "TA04122026.08",
+   "logged_at": "2026-12-04T19:07+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Acquia (Drupal cloud) breached ~19 Nov; env variables/secrets possibly copied; customers told to rotate credentials; no CVE",
+   "logged_at": "2026-12-04T19:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/hackers-hijack-n-central-servers",
+   "title": "Hackers Exploit 4EverAble2Shell to Take Control of N-central Servers and Install Crypto Miners",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "N-central CVE-2026-90436 miners/honeypot data; covered by TA19112026.01; Hotfix 3/4 already logged 18 Nov; no new CVE/IOCs, not drafted",
+   "logged_at": "2026-12-04T19:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/canon-scanner-masks-malware",
+   "title": "Hackers Hide Malware Behind Signed Canon Scanner to Hijack Windows Processes",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "PhantomScan loader via DLL sideloading of signed Canon CNMFSUT6.EXE (LevelBlue SpiderLabs); unattributed; no CVE",
+   "logged_at": "2026-12-04T19:07+05:30"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Same Woolworths breach already logged 4 Dec; no CVE",
+   "logged_at": "2026-12-04T19:07+05:30"
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads",
+   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "EU regulatory fine over scam ads; not read; no CVE",
+   "logged_at": "2026-12-04T19:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/doordash-confirms-security-incident/",
+   "title": "Hackers Breach DoorDash Systems, Exposing Personal Information of Delivery Drivers",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Same DoorDash breach already logged 4 Dec; no CVE",
+   "logged_at": "2026-12-04T19:07+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/owasp-releases-2026-top-10-list/",
+   "title": "OWASP Releases 2026 Top 10 List Featuring Two New Security Categories",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "published 2 Jan 2026, older than 2 days; not triaged",
+   "logged_at": "2026-12-04T19:07+05:30"
   }
  ],
  "ids": {
@@ -7165,6 +7238,6 @@
   "01122026": 5,
   "02122026": 2,
   "03122026": 2,
-  "04122026": 7
+  "04122026": 8
  }
 }
