@@ -6994,6 +6994,96 @@
    "priority": "High",
    "note": "Veeam SPC CVE-2026-58072/CVE-2026-58073 + 8 OpenEMR CVEs exploited; already covered by TA04122026.07/.08, not in KEV, no new info seen; found via search (homepages blocked)",
    "logged_at": "2026-12-05T17:04+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "4 Dec: gskill.com download links swapped to trojanised Trident Z Lighting Control MSI (JS backdoor via tampered Twake app.asar); consumer RGB software, scale unknown; no CVE; found via search (homepages blocked)",
+   "logged_at": "2026-12-05T19:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "3 Dec: Win11 updates since 28 Oct fail to boot with PxHlpa64.sys <=3.1.16 + VBS; operational issue, no CVE",
+   "logged_at": "2026-12-05T19:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Consumer Roblox-themed infostealer via YouTube; same campaign as CyberPress Roblox extensions item; no CVE",
+   "logged_at": "2026-12-05T19:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/check-point-warns-critical-flaw-lets-hackers-execute-code-as-root/",
+   "title": "New Check Point flaw lets hackers execute code with root privileges",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Published 18 Sep 2026 (CVE-2026-91843 SMS login overflow); older than 2 days; not triaged",
+   "logged_at": "2026-12-05T19:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/trellix-source-code-breach-claimed-by-ransomhouse-hackers/",
+   "title": "Trellix source code breach claimed by RansomHouse hackers",
+   "source": "BleepingComputer",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Published 8 May 2026; older than 2 days; not triaged",
+   "logged_at": "2026-12-05T19:00+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/mozilla-google-apple-block-compromised-emudhra-ca-certificates/",
+   "title": "Mozilla, Google, Apple block compromised eMudhra CA certificates",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Published 20 Oct 2026 (eMudhra CA revocations); older than 2 days; not triaged",
+   "logged_at": "2026-12-05T19:00+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Opinion/overview piece; no specific incident or CVE",
+   "logged_at": "2026-12-05T19:00+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/trump-orders-defense-contractors-to-map-software-suppliers-across-critical-supply-chains/",
+   "title": "Trump Orders Defense Contractors to Map Software, Suppliers Across Critical Supply Chains",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "US policy news; no CVE",
+   "logged_at": "2026-12-05T19:00+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/obsidian-security-raises-85-million-at-1-1-billion-valuation/",
+   "title": "Obsidian Security Raises $85 Million at $1.1 Billion Valuation",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Funding news; no CVE",
+   "logged_at": "2026-12-05T19:00+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/wireshark-5-0-0-released/",
+   "title": "Wireshark 5.0.0 Released With Process-Level Packet Tracking and Enhanced Network Analysis",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Tool release; no CVE",
+   "logged_at": "2026-12-05T19:00+05:30"
   }
  ],
  "ids": {
