@@ -6976,6 +6976,24 @@
    "priority": "Medium",
    "note": "Same story as THN GitHub commit history espionage entry; no CVE",
    "logged_at": "2026-12-05T15:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "Critical",
+   "note": "KEV 4 Dec: Azure APIM CVE-2026-139934 + PingIDM CVE-2026-80325/CVE-2026-80326; already covered by TA05122026.01/.02, no new info; found via search (homepages blocked)",
+   "logged_at": "2026-12-05T17:04+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "Veeam SPC CVE-2026-58072/CVE-2026-58073 + 8 OpenEMR CVEs exploited; already covered by TA04122026.07/.08, not in KEV, no new info seen; found via search (homepages blocked)",
+   "logged_at": "2026-12-05T17:04+05:30"
   }
  ],
  "ids": {
