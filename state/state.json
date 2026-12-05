@@ -6821,6 +6821,151 @@
    "priority": "Low",
    "note": "Weekly roundup; Veeam SPC (TA04122026.07) and CODESYS PLC2SHELL (TA04122026.04) already covered; no new CVE",
    "logged_at": "2026-12-05T11:11+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "EAGERBEE backdoor with 52-command spy plugin targeting Russia/Belarus; regional espionage, no CVE",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "Alibaba Cloud prompt-injecting AI agents requesting local sensitive data; no CVE",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Medium",
+   "note": "ARTEX AI attack framework: 7,596 new consoles after takedown; ARTEX already logged; no CVE",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "source": "The Hacker News",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Chrome to distrust P-256 CA keys from Mar 2027; policy change, no CVE",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "UK ransomware payment ban for public sector/CNI; policy news",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "source": "The Hacker News",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Weekly ThreatsDay roundup (3 Dec); no single new incident",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/microsoft-365-copilot-flaws-allow-zero-click/",
+   "title": "Microsoft 365 Copilot Flaws Allow Zero-Click Data Theft Through Emails, OneDrive and SharePoint",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Medium",
+   "note": "Cato ReLeak: M365 Copilot zero-click exfil chains CVE-2026-124115, CVE-2026-124132; patched by Microsoft Nov 2026; not exploited",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/lets-encrypt-quantum-resistant-tls-certificates/",
+   "title": "Let's Encrypt Speeds Up Quantum-Resistant TLS Certificates With ML-DSA Cryptography",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Let's Encrypt ML-DSA certificates; industry news",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/critical-magento-openmage-flaw/",
+   "title": "Critical Magento OpenMage Flaw Could Let Hackers Execute Malicious Code on E-Commerce Servers",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "High",
+   "note": "OpenMage magento-lts GHSA-qjwx-wccq-qmj5 (no CVE, CVSS 6.6) media API file write to RCE; exploited vs 20.19.1 store; fixed 20.18.6/20.19.4/21.0.0-beta7",
+   "advisory_id": "TA05122026.03",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/google-chrome-adds-https-first-protection/",
+   "title": "Google Chrome Adds HTTPS-First Protection to Block Hackers From Exploiting Insecure HTTP Connections",
+   "source": "CyberPress",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Chrome HTTPS-First feature; product news",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/critical-zoom-workplace-flaw/",
+   "title": "Critical Zoom Workplace Flaw Lets Unauthenticated Attackers Take Over Accounts",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Zoom Workplace CVE-2026-53412 (9.8); article dated 16 Jul 2026, old; Zoom already logged",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://cyberpress.org/cisa-oracle-e-business-suite-takeover-flaw/",
+   "title": "CISA Adds Actively Exploited Oracle E-Business Suite Takeover Flaw to KEV",
+   "source": "CyberPress",
+   "type": "Vulnerability",
+   "priority": "Low",
+   "note": "Oracle EBS CVE-2026-46817 KEV 15 Jul 2026; article dated 16 Jul 2026, old",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "source": "BleepingComputer",
+   "type": "Vulnerability",
+   "priority": "Critical",
+   "note": "TeamCity CVE-2026-136858 exploitation; already covered by TA04122026.06, no new info",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Same DoorDash breach already logged 4 Dec; no CVE",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "Feedback Friday on AI-driven encryption warnings; commentary",
+   "logged_at": "2026-12-05T13:06+05:30"
+  },
+  {
+   "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+   "source": "SecurityWeek",
+   "type": "Threat",
+   "priority": "Low",
+   "note": "F5 acquires Zenity; industry news",
+   "logged_at": "2026-12-05T13:06+05:30"
   }
  ],
  "ids": {
@@ -6842,6 +6987,6 @@
   "02122026": 2,
   "03122026": 2,
   "04122026": 8,
-  "05122026": 2
+  "05122026": 3
  }
 }
